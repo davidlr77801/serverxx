@@ -1,0 +1,25 @@
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>Pokémon App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="formulario">
+    <h2>Registro</h2>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Contraseña" required>
+    <button onclick="registrar()">Registrar</button>
+    <p id="mensaje"></p>
+  </div>
+
+  <div id="buscador" style="display:none;">
+    <h2>Buscar Pokémon</h2>
+    <input type="text" id="nombrePokemon" placeholder="Nombre o número">
+    <button onclick="buscarPokemon()">Buscar</button>
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
