@@ -1,0 +1,5 @@
+# Ignorar entorno virtual
+backend/venv/
+__pycache__/
+*.pyc
+.env
